@@ -77,7 +77,8 @@ output.png
 
 ## Tabela comparativa
 
-<img width="1004" height="256" alt="image" src="https://github.com/user-attachments/assets/6a4ec4f5-5bf8-4318-894f-a48b3f9f9b3b" />
+<img width="1004" height="256" alt="image" src="https://github.com/user-attachments/assets/903feb68-d375-4872-937a-62ab21fe8b43" />
+
 
 
 ## Resultados
